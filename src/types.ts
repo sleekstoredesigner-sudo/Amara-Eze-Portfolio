@@ -157,7 +157,7 @@ export const SOCIAL_LINKS: SocialLink[] = [
   },
   {
     name: 'WhatsApp',
-    url: 'https://wa.me/2348026673300',
+    url: 'https://wa.me/2348156345678',
     iconType: 'whatsapp',
     ariaLabel: 'Message Amara Eze Design Studio on WhatsApp'
   }

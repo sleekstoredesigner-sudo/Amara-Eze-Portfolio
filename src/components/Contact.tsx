@@ -172,8 +172,8 @@ export default function Contact() {
                   </div>
                   <div>
                     <span className="text-[10px] uppercase tracking-widest text-brand-cream/40 block">WhatsApp Hotline</span>
-                    <a href="tel:+2348026673300" className="text-base font-bold hover:text-brand-saffron transition-colors">
-                      +234 802 667 3300
+                    <a href="tel:+2348156345678" className="text-base font-bold hover:text-brand-saffron transition-colors">
+                      +234 815 634 5678
                     </a>
                   </div>
                 </div>

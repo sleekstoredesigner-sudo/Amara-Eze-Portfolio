@@ -10,7 +10,7 @@ export default function WhatsAppFloat() {
 
       {/* Floating Button */}
       <a
-        href="https://wa.me/2348026673300"
+        href="https://wa.me/2348156345678"
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Direct message Amara Eze on WhatsApp"
