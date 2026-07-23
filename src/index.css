@@ -1,0 +1,104 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Syne", sans-serif;
+  --font-display: "Syne", sans-serif;
+  
+  --color-brand-black: #0D0B0B;
+  --color-brand-saffron: #F5A623;
+  --color-brand-terracotta: #C0522A;
+  --color-brand-cream: #FDF5E6;
+}
+
+/* Custom selection styling */
+::selection {
+  background-color: #F5A623;
+  color: #0D0B0B;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #0D0B0B;
+}
+::-webkit-scrollbar-thumb {
+  background: #C0522A;
+  border: 2px solid #0D0B0B;
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #F5A623;
+}
+
+/* Animated Grid Keyframes for Mondrian style shifting */
+@keyframes tileShift1 {
+  0%, 100% { background-color: #0D0B0B; } /* Black */
+  25% { background-color: #F5A623; }      /* Saffron */
+  50% { background-color: #C0522A; }      /* Terracotta */
+  75% { background-color: #FDF5E6; }      /* Cream */
+}
+
+@keyframes tileShift2 {
+  0%, 100% { background-color: #F5A623; } /* Saffron */
+  25% { background-color: #C0522A; }      /* Terracotta */
+  50% { background-color: #FDF5E6; }      /* Cream */
+  75% { background-color: #0D0B0B; }      /* Black */
+}
+
+@keyframes tileShift3 {
+  0%, 100% { background-color: #C0522A; } /* Terracotta */
+  25% { background-color: #FDF5E6; }      /* Cream */
+  50% { background-color: #0D0B0B; }      /* Black */
+  75% { background-color: #F5A623; }      /* Saffron */
+}
+
+@keyframes tileShift4 {
+  0%, 100% { background-color: #FDF5E6; } /* Cream */
+  25% { background-color: #0D0B0B; }      /* Black */
+  50% { background-color: #F5A623; }      /* Saffron */
+  75% { background-color: #C0522A; }      /* Terracotta */
+}
+
+/* Animation Utilities */
+.animate-tile-1 {
+  animation: tileShift1 12s ease-in-out infinite;
+}
+
+.animate-tile-2 {
+  animation: tileShift2 12s ease-in-out infinite;
+}
+
+.animate-tile-3 {
+  animation: tileShift3 12s ease-in-out infinite;
+}
+
+.animate-tile-4 {
+  animation: tileShift4 12s ease-in-out infinite;
+}
+
+/* Fullscreen animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 1s ease-out forwards;
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
